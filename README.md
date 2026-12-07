@@ -4,6 +4,8 @@
 
 The bot includes dynamic **Jedi and Sith holocrons** that unlock hidden wisdom from across the galaxy, adding a rich layer of interactivity and mystery to the experience.
 
+[![Tests](https://img.shields.io/github/actions/workflow/status/TheAbubakrAbu/Aurebesh-Droid/deploy.yml?branch=main&label=tests&logo=githubactions&logoColor=white)](https://github.com/TheAbubakrAbu/Aurebesh-Droid/actions/workflows/deploy.yml) [![Add to Discord](https://img.shields.io/badge/Add%20to%20Discord-5865F2?logo=discord&logoColor=white)](https://discord.ly/aurebesh-droid) [![Latest release](https://img.shields.io/github/v/release/TheAbubakrAbu/Aurebesh-Droid?color=0D96F6)](https://github.com/TheAbubakrAbu/Aurebesh-Droid/releases/latest) ![C++20 and D++](https://img.shields.io/badge/C%2B%2B20-D%2B%2B-00599C?logo=cplusplus&logoColor=white) [![License: MIT](https://img.shields.io/github/license/TheAbubakrAbu/Aurebesh-Droid?color=97CA00)](LICENSE)
+
 Created by **Abubakr Elmallah** on **June 18, 2025**.
 
 [**Add Aurebesh Droid to Your Discord Server**](https://discord.ly/aurebesh-droid)
