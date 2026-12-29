@@ -38,7 +38,7 @@ Nothing set: no redirects, and Public Client is off.
 
 ## Bot
 
-- **Icon:** the Aurebesh Droid logo
+- **Icon:** [`logo.jpg`](../logo.jpg) (1024 x 1024): an open holocron with Aurek and Besh as its hologram. The holocron answers show the same picture in their own colors.
 - **Banner:** [`banner.png`](../banner.png) (1360 x 480, Discord's 17:6 at twice the size): the name in Aurebesh and English, with the bot's Sith and Jedi holocrons. The earlier holocron picture is kept as [`src/assets/images/banner-old.jpg`](../src/assets/images/banner-old.jpg).
 - **Username:** Aurebesh Droid
 - **Status:** "Playing 🔤 Aurebesh", set in code in `main.cpp`
